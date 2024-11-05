@@ -1,1 +1,2 @@
-Welcome to the DotNetPractices wiki!
+Aqui você encontrará documentações de boas práticas relacionadas a linguagem C#.
+
