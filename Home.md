@@ -6,6 +6,7 @@ Abaixo contém minha lista de padrões de boas práticas
 - :green_book: [Clean Code](https://github.com/MarcosPiccoli/DotNetPractices/wiki/Padr%C3%B5es-Clean-Code)
 - :scroll: [Princípios SOLID](https://github.com/MarcosPiccoli/DotNetPractices/wiki/Princ%C3%ADpios-SOLID)
 - :book: [Object Calisthenics](https://github.com/MarcosPiccoli/DotNetPractices/wiki/Object-Calisthenics)
+- ✍️ [Boas práticas de desenvolvimento](https://github.com/MarcosPiccoli/DotNetPractices/wiki/Boas-pr%C3%A1ticas-de-desenvolvimento)
 
 ### ⚓ .Net (C#)
 - :page_facing_up: [C# Coding Style](https://github.com/MarcosPiccoli/DotNetPractices/wiki/C%23-Coding-Style)
