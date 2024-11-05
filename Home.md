@@ -9,7 +9,8 @@ Abaixo está listada minha coleção para boas práticas
 {.links-list}
 
 #### :anchor: .Net (C#)
-- [:mag: C# Coding Style](https://github.com/MarcosPiccoli/DotNetPractices/wiki/C%23-Coding-Style)
+- [:page_facing_up: C# Coding Style](https://github.com/MarcosPiccoli/DotNetPractices/wiki/C%23-Coding-Style)
 
 #### Visual Studio
-[:mag: Configuração do Code CleanUp do Visual Studio](https://github.com/MarcosPiccoli/DotNetPractices/wiki/VisualStudio-%E2%80%90-Code-Cleanup)
+- [🔍 Configuração do Code CleanUp do Visual Studio](https://github.com/MarcosPiccoli/DotNetPractices/wiki/VisualStudio-%E2%80%90-Code-Cleanup)
+{.links-list}
