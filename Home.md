@@ -15,4 +15,4 @@ Abaixo está listada minha coleção para boas práticas
 
 
 #### :link: Links úteis:
-[Convenções de nomenclatura](https://www.alura.com.br/artigos/convencoes-nomenclatura-camel-pascal-kebab-snake-case)
+- [Convenções de nomenclatura](https://www.alura.com.br/artigos/convencoes-nomenclatura-camel-pascal-kebab-snake-case)
