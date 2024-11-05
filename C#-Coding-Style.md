@@ -62,7 +62,7 @@ Seguir estes padrões é fundamental para garantir a consistência e a legibilid
 	}
 	```
 1. Utilize o modificador `sealed` para todos os tipos, ao menos que a extensão deles seja necessária.
-1. Objetos do tipo <a href="#regras-nomeclatura-dto-sufixo">DTO</a> devem ser do tipo `record`, vulgo casos muito específicos que se justifique o uso como `class`
+1. Objetos do tipo DTO (Data Transfer Object) devem ser do tipo `record`, vulgo casos muito específicos que se justifique o uso como `class`
 1. Evite mais do que uma linha em branco em qualquer momento.
 1. Evite espaços em branco desnecessário. Por exemplo, evite `if (x == 0),,,`, no qual cada `,` representa um espaço em branco.
 1. Para tipos primitivos, utilizamos as palavras-chaves da linguagem ao invés de tipo [BCL](https://learn.microsoft.com/pt-br/dotnet/standard/class-library-overview#system-namespace) (por exemplo, `int, string, float` ao invés de `Int32, String, Single`) tanto para referências de tipo quanto para chamadas de método (por exemplo, `int.Parse` ao invés de `Int32.Parse`).
@@ -119,7 +119,7 @@ Seguir estes padrões é fundamental para garantir a consistência e a legibilid
 1. Classes responsáveis por receber requisições do usuário, processar essas solicitações e coordenar a resposta devem possuir o sufixo `Controller` no seu nome (por exemplo, `ProductController`, `CustomerController`).
 1. Classes responsáveis por implementar e conter a regra de negócio da aplicação, servindo como a ponte entre a camada de usuário e a de acesso a dados devem possuir o sufixo `Service` no seu nome (por exemplo, `ProductService`, `CustomerService`).
 1. Classes responsáveis por realizar o acesso a dados devem conter o sufixo `Repository` (por exemplo, `ProductRepository`, `CustomerRepository`).
-1. <span id="regras-nomeclatura-dto-sufixo"></span>Objetos responsáveis por realizar a transferência de dados entre aplicações (`DTOs`) devem possuir o sufixo de Request (quando são dados de entrada) ou Response (quando são dados de saída).
+1. Objetos responsáveis por realizar a transferência de dados entre aplicações (`DTOs`) devem possuir o sufixo de Request (quando são dados de entrada) ou Response (quando são dados de saída).
 
 ## Códigos de exemplo:
 ``` cs
